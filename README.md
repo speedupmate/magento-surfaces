@@ -15,6 +15,10 @@ One branch per release:
 | `surface/hyva-theme-module-<version>` | `hyva-themes/magento2-theme-module` |
 | `surface/hyva-default-theme-<version>` | `hyva-themes/magento2-default-theme` |
 | `surface/hyva-compat-module-fallback-<version>` | `hyva-themes/magento2-compat-module-fallback` |
+| `surface/hyva-base-layout-reset-<version>` | `hyva-themes/magento2-base-layout-reset` |
+| `surface/hyva-email-module-<version>` | `hyva-themes/magento2-email-module` |
+| `surface/hyva-order-cancellation-webapi-<version>` | `hyva-themes/magento2-order-cancellation-webapi` |
+| `surface/hyva-mollie-theme-bundle-<version>` | `hyva-themes/magento2-mollie-theme-bundle` |
 | `surface/magewire-<version>` | `magewirephp/magewire` |
 
 Each branch has a `manifest.json` and one `surface.json` per package. The Magento and Mage-OS branches also have a
